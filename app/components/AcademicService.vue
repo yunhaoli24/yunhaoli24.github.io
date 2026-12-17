@@ -39,7 +39,10 @@ type ServiceGroup = {
 const visibleServiceGroups: ServiceGroup[] = [
   {
     title: "Journal Reviewer",
-    items: ["IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)"],
+    items: [
+      "IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)",
+      "BMC Medical Informatics and Decision Making",
+    ],
   },
   {
     title: "Conference Reviewer",
